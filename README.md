@@ -6,9 +6,7 @@ This project analyses Swedish residential property sales data to understand hous
 
 The project combines **SQL Server** for data validation and business analysis with **Microsoft Excel** for data cleaning, exploratory analysis, Pivot Tables, and dashboard visualisation.
 
-The objective was to transform housing transaction data into meaningful business insights that could support buyers, sellers, real-estate professionals, and market analysts.
-
----
+The objective was to transform housing transaction data into meaningful business insights that could support buyers, sellers, real-estate professionals, and market ana
 
 ## 🎯 Business Questions
 
@@ -25,7 +23,6 @@ The analysis focuses on answering the following questions:
 9. How does room count influence property pricing?
 10. Are there data-quality issues that could affect the analysis?
 
----
 
 ## 🛠️ Tools Used
 
@@ -37,7 +34,6 @@ The analysis focuses on answering the following questions:
 * **Data Cleaning**
 * **Data Visualisation**
 
----
 
 ## 📊 Dataset
 
@@ -58,7 +54,6 @@ The dataset contains information such as:
 
 The analysed sales cover the period from **24 February 2022 to 17 June 2022**.
 
----
 
 # 🔍 Data Quality Assessment
 
@@ -80,7 +75,6 @@ SQL:
 
 `sql/01_data_quality_assessment.sql`
 
----
 
 # 📈 Executive Market KPIs
 
@@ -105,7 +99,6 @@ SQL:
 
 `sql/03_executive_market_kpis.sql`
 
----
 
 # 💰 Municipality Price Analysis
 
@@ -134,7 +127,6 @@ SQL:
 
 `sql/06_median_sale_price_by_municipality.sql`
 
----
 
 # 🔥 Bidding Competition by Municipality
 
@@ -161,7 +153,6 @@ SQL:
 
 `sql/07_bidding_competition_by_municipality.sql`
 
----
 
 # 🏷️ Sale Outcome Analysis
 
@@ -180,7 +171,6 @@ SQL:
 
 `sql/04_sale_outcome_distribution.sql`
 
----
 
 # 🛒 Buyer Opportunity Analysis
 
@@ -197,7 +187,6 @@ SQL:
 
 `sql/09_properties_sold_below_asking.sql`
 
----
 
 # ⚔️ Strongest Bidding Wars
 
@@ -213,7 +202,6 @@ SQL:
 
 `sql/08_strongest_bidding_wars.sql`
 
----
 
 # 📅 Monthly Market Trend
 
@@ -230,7 +218,6 @@ SQL:
 
 `sql/10_monthly_market_trend.sql`
 
----
 
 # 📉 Month-over-Month Price Analysis
 
@@ -249,7 +236,6 @@ SQL:
 
 `sql/11_month_over_month_price_change.sql`
 
----
 
 # 🗺️ Most Expensive Districts
 
@@ -269,7 +255,6 @@ SQL:
 
 `sql/12_most_expensive_districts.sql`
 
----
 
 # 📐 Property Size Segmentation
 
@@ -295,7 +280,6 @@ SQL:
 
 `sql/13_property_size_segment_analysis.sql`
 
----
 
 # 🚪 Room Count Analysis
 
@@ -312,7 +296,6 @@ SQL:
 
 `sql/14_room_count_analysis.sql`
 
----
 
 # 🧠 SQL Techniques Demonstrated
 
@@ -339,7 +322,6 @@ This project demonstrates practical use of:
 * Data-quality validation
 * Market segmentation
 
----
 
 # 📊 Excel Dashboard
 
@@ -349,7 +331,6 @@ The final Excel dashboard summarises the most important housing-market KPIs and 
 
 The dashboard complements the SQL analysis by converting query results into clear business-oriented visualisations.
 
----
 
 # 🔄 Project Workflow
 
@@ -371,7 +352,6 @@ Business Insights
 Excel Dashboard
 ```
 
----
 
 # 💡 Key Business Insights
 
@@ -389,7 +369,6 @@ Excel Dashboard
 
 7. **Buyer opportunities still existed:** Despite strong overall competition, some properties sold materially below their asking prices.
 
----
 
 # 📂 Repository Structure
 
@@ -428,9 +407,8 @@ hemnet-housing-market-analysis/
 │
 └── images/
     └── hemnet_dashboard.png
-```
 
----
+
 
 # 🎯 Skills Demonstrated
 
@@ -445,8 +423,6 @@ This project demonstrates my ability to:
 * Create executive KPIs
 * Build Excel dashboards
 * Communicate technical analysis as clear business insights
-
----
 
 ## 👤 Author
 
